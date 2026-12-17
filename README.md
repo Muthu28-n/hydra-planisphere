@@ -9,3 +9,5 @@ A 2D HTML5 Canvas spin-driven horror game set in braided delta aqueducts.
 - **6 Progressive Levels**: Open all Sky Portals before the timer runs out.
 
 - Polished gameplay balance and HUD clarity.
+
+- Verified 60fps requestAnimationFrame loop.
