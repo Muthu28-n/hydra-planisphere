@@ -7,3 +7,5 @@ A 2D HTML5 Canvas spin-driven horror game set in braided delta aqueducts.
 - **Phase Barriers**: Barriers cycle through **Red**, **Amber**, and **Cyan**. Match or wait for the right phase!
 - **Avoid Floodgates**: Keep the star-beam clear of drifting **Silted Floodgate Locks**.
 - **6 Progressive Levels**: Open all Sky Portals before the timer runs out.
+
+- Polished gameplay balance and HUD clarity.
