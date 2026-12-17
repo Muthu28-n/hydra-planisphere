@@ -13,3 +13,5 @@ A 2D HTML5 Canvas spin-driven horror game set in braided delta aqueducts.
 - Verified 60fps requestAnimationFrame loop.
 
 - Polished gameplay balance and HUD clarity.
+
+- Verified 60fps requestAnimationFrame loop.
