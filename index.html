@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G0742: Hydra Planisphere</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-shell">
+    <header id="top-bar">
+      <div class="brand">
+        <span class="badge">G0742</span>
+        <h1>Hydra Planisphere</h1>
+      </div>
+      <div class="quick-actions">
+        <select id="level-select" aria-label="Select Level">
+          <option value="1">Level 1: Calm Aqueduct</option>
+          <option value="2">Level 2: Split-Lane Delta</option>
+          <option value="3">Level 3: Amber-Cyan Locks</option>
+          <option value="4">Level 4: Silted Floodgates</option>
+          <option value="5">Level 5: Hydra Confluence</option>
+          <option value="6">Level 6: Abyssal Sky Portal</option>
+        </select>
+        <button id="btn-help" type="button">How to Play</button>
+        <button id="btn-restart" type="button">Restart (R)</button>
+      </div>
+    </header>
+    <main id="canvas-wrap">
+      <canvas id="game-canvas" width="960" height="600"></canvas>
+    </main>
+    <footer id="controls-bar">
+      <span><strong>Spin Mask:</strong> Drag or <code>A/D</code> / <code>&larr;/&rarr;</code></span>
+      <span><strong>Open Portal:</strong> Align with Constellation on matching Phase</span>
+      <span><strong>Restart:</strong> <code>R</code></span>
+    </footer>
+  </div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
