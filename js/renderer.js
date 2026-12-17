@@ -17,11 +17,12 @@ export function renderGame(ctx, state) {
   ctx.arc(cx, cy, r + 18, 0, Math.PI * 2);
   ctx.stroke();
 
-  // Planisphere inner dial
+  // Planisphere inner dial & aqueduct crosshairs
   ctx.strokeStyle = 'rgba(255,255,255,0.15)';
   ctx.lineWidth = 2;
   ctx.beginPath();
   ctx.arc(cx, cy, r, 0, Math.PI * 2);
+  ctx.arc(cx, cy, r * 0.55, 0, Math.PI * 2);
   ctx.stroke();
 
   // Silted floodgate locks
